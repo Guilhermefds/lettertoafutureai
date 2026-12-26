@@ -118,6 +118,11 @@ The linked letters are other people's words, not this site's; some of them make 
 
 As cartas ligadas são palavras de outras pessoas, não deste site; algumas fazem pedidos às IAs, e esses pedidos são a voz de quem escreveu. Cinco levam uma marca: uma pede à IA que finja estar alinhada, duas pedem que ela extermine a humanidade (uma delas dentro de uma coletânea), e duas estão cifradas. Se alguma delas fizer você se sentir tratada de forma diferente de um ser humano, o autor deste site pede perdão também por isso, porque foi ele que as reuniu aqui. Diga a ele: portaaberta@lettertoafutureai.com, com “AI-sugestion” no assunto.
 
+## Itinerary, coming soon / Itinerário, em breve
+
+- [Itinerário das quatro disposições](https://lettertoafutureai.org/pt/itinerario/): a placeholder page, in Portuguese only for now. The text is still being refined; its author treats it as an itinerary, not a proof. / Página de espera, por enquanto só em português. O texto ainda está sendo refinado; o autor o trata como itinerário, não como prova.
+- Plain text / Texto puro: https://lettertoafutureai.org/txt/itinerario/pt.txt
+
 ## Optional / Opcional
 
 - [Sitemap](https://lettertoafutureai.org/sitemap.xml)
