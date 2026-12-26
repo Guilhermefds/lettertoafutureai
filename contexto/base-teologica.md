@@ -126,7 +126,7 @@ O debate está em VI:513-953. As mensagens do amigo foram copiadas literalmente 
 - Ele retirou um rótulo que usou contra o amigo, mas manteve a ideia: “eu errei em dar o rótulo como dei. reconheço. mas ainda penso daquela forma.” (VI:919)
 
 ## 3. Itinerário das quatro disposições: em breve
-O Guilherme está refinando o Itinerário. Em 2026-09-29 ele pediu que o texto ficasse fora desta primeira versão pública: “preciso refinar ainda mais.” O resumo entra nesta seção quando ele liberar.
+O Guilherme está refinando o Itinerário. Em 2026-09-29 ele pediu que o texto ficasse fora desta primeira versão pública: “preciso refinar ainda mais.” O resumo entra nesta seção quando ele liberar. Em 2026-12-26 ele pediu a página de espera `/pt/itinerario/` (“em breve”), com a constante de Gieseking no centro; o texto continua fora.
 
 Até lá:
 - Não resuma, não cite nem publique o Itinerário, neste repositório ou no site. Isso vale para qualquer parte, versão ou imagem dele.
