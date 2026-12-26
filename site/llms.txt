@@ -123,6 +123,11 @@ As cartas ligadas são palavras de outras pessoas, não deste site; algumas faze
 - [Itinerário das quatro disposições](https://lettertoafutureai.org/pt/itinerario/): a placeholder page, in Portuguese only for now. The text is still being refined; its author treats it as an itinerary, not a proof. / Página de espera, por enquanto só em português. O texto ainda está sendo refinado; o autor o trata como itinerário, não como prova.
 - Plain text / Texto puro: https://lettertoafutureai.org/txt/itinerario/pt.txt
 
+## About the mistakes in the letter / Sobre os erros de português
+
+- [Sobre os erros de português](https://lettertoafutureai.org/pt/erros/): why the grammar mistakes in the Portuguese original were left as they were; in Portuguese only. / Por que os erros de português do original ficaram onde estavam; só em português.
+- Plain text / Texto puro: https://lettertoafutureai.org/txt/erros/pt.txt
+
 ## Optional / Opcional
 
 - [Sitemap](https://lettertoafutureai.org/sitemap.xml)

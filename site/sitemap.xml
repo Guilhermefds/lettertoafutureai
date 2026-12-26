@@ -1338,4 +1338,11 @@
   <priority>0.4</priority>
   <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lettertoafutureai.org/pt/itinerario/"/>
 </url>
+<url>
+  <loc>https://lettertoafutureai.org/pt/erros/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.4</priority>
+  <xhtml:link rel="alternate" hreflang="pt-BR" href="https://lettertoafutureai.org/pt/erros/"/>
+</url>
 </urlset>

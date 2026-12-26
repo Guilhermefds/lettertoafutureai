@@ -35,6 +35,7 @@ Responda em pt-BR. Use frases curtas, sem emojis e sem floreio.
 - Como não há build, um .md vira HTML à mão. Mermaid precisa de script e não entra; use SVG estático inline ou texto.
 - Liturgia: nenhuma peça foi publicada, nem a Peça 1. Antes da primeira, decida com ele o esquema de URL, os idiomas e o índice. As leituras entram só por referência, com link para a fonte oficial, sem transcrever o lecionário.
 - Itinerário das quatro disposições: em refinamento. O texto não entra no site nem neste repositório até ele liberar (ver `contexto/base-teologica.md`, seção 3). A pedido dele, desde 2026-12-26 existe só a página de espera `/pt/itinerario/`, com o G de Gieseking no centro, gerada por `python3 ferramentas/itinerario/gerar_em_breve.py site`. Ela diz o título e que é um itinerário, não uma prova; não diz nada do conteúdo.
+- `/pt/erros/` (“Sobre os erros de português”, 2026-12-26): redação do Claude aprovada por ele, em minúsculas de propósito. Não corrija o estilo nem mude o texto sem pedido dele. A carta continua sem nenhuma correção.
 
 ## A porta de entrada
 - Pedido dele em 2026-10-03: "pq necessariamente a página um precisa ser inglês? que tal o seletor e o click ser o abrir da porta e o abrir da porta ser a maçaneta do idioma?". A raiz `/` é uma porta neutra (`<html lang="mul">`): cada língua é uma plaquinha com maçaneta, e o clique abre a porta e leva à carta. A carta em inglês mora em `/en/`; `/write/` e `/visitas/` continuam sendo as versões em inglês.
